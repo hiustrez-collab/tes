@@ -1,0 +1,811 @@
+{
+ "provider": "elevenlabs",
+ "voice": "pNInz6obpgDQGcFmaJgB",
+ "duration": 32.903,
+ "lines": [
+  {
+   "index": 0,
+   "text": "In this town, every hug makes a trampoline pop out of the ground.",
+   "start": 0.0,
+   "end": 2.667,
+   "words": [
+    {
+     "word": "In",
+     "start": 0.0,
+     "end": 0.089
+    },
+    {
+     "word": "this",
+     "start": 0.129,
+     "end": 0.229
+    },
+    {
+     "word": "town,",
+     "start": 0.279,
+     "end": 0.557
+    },
+    {
+     "word": "every",
+     "start": 0.597,
+     "end": 0.777
+    },
+    {
+     "word": "hug",
+     "start": 0.816,
+     "end": 0.985
+    },
+    {
+     "word": "makes",
+     "start": 1.025,
+     "end": 1.155
+    },
+    {
+     "word": "a",
+     "start": 1.174,
+     "end": 1.194
+    },
+    {
+     "word": "trampoline",
+     "start": 1.224,
+     "end": 1.642
+    },
+    {
+     "word": "pop",
+     "start": 1.682,
+     "end": 1.851
+    },
+    {
+     "word": "out",
+     "start": 1.901,
+     "end": 1.971
+    },
+    {
+     "word": "of",
+     "start": 1.99,
+     "end": 2.03
+    },
+    {
+     "word": "the",
+     "start": 2.05,
+     "end": 2.109
+    },
+    {
+     "word": "ground.",
+     "start": 2.139,
+     "end": 2.667
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "A quick hug makes a plate-sized one. A real hug bounces a bus.",
+   "start": 2.735,
+   "end": 5.642,
+   "words": [
+    {
+     "word": "A",
+     "start": 2.735,
+     "end": 2.785
+    },
+    {
+     "word": "quick",
+     "start": 2.845,
+     "end": 2.974
+    },
+    {
+     "word": "hug",
+     "start": 3.014,
+     "end": 3.223
+    },
+    {
+     "word": "makes",
+     "start": 3.273,
+     "end": 3.402
+    },
+    {
+     "word": "a",
+     "start": 3.422,
+     "end": 3.441
+    },
+    {
+     "word": "plate-sized",
+     "start": 3.471,
+     "end": 3.909
+    },
+    {
+     "word": "one.",
+     "start": 3.959,
+     "end": 4.198
+    },
+    {
+     "word": "A",
+     "start": 4.347,
+     "end": 4.397
+    },
+    {
+     "word": "real",
+     "start": 4.467,
+     "end": 4.626
+    },
+    {
+     "word": "hug",
+     "start": 4.676,
+     "end": 4.845
+    },
+    {
+     "word": "bounces",
+     "start": 4.894,
+     "end": 5.123
+    },
+    {
+     "word": "a",
+     "start": 5.153,
+     "end": 5.173
+    },
+    {
+     "word": "bus.",
+     "start": 5.213,
+     "end": 5.641
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "So nobody hugs. People high-five with oven mitts.",
+   "start": 5.71,
+   "end": 7.859,
+   "words": [
+    {
+     "word": "So",
+     "start": 5.71,
+     "end": 5.82
+    },
+    {
+     "word": "nobody",
+     "start": 5.879,
+     "end": 6.088
+    },
+    {
+     "word": "hugs.",
+     "start": 6.129,
+     "end": 6.447
+    },
+    {
+     "word": "People",
+     "start": 6.645,
+     "end": 6.815
+    },
+    {
+     "word": "high-five",
+     "start": 6.855,
+     "end": 7.163
+    },
+    {
+     "word": "with",
+     "start": 7.183,
+     "end": 7.263
+    },
+    {
+     "word": "oven",
+     "start": 7.303,
+     "end": 7.452
+    },
+    {
+     "word": "mitts.",
+     "start": 7.482,
+     "end": 7.86
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "And me? The toughest kid here. No hugs in 4 years.",
+   "start": 7.928,
+   "end": 10.356,
+   "words": [
+    {
+     "word": "And",
+     "start": 7.928,
+     "end": 8.037
+    },
+    {
+     "word": "me?",
+     "start": 8.087,
+     "end": 8.336
+    },
+    {
+     "word": "The",
+     "start": 8.614,
+     "end": 8.694
+    },
+    {
+     "word": "toughest",
+     "start": 8.724,
+     "end": 8.893
+    },
+    {
+     "word": "kid",
+     "start": 8.913,
+     "end": 9.022
+    },
+    {
+     "word": "here.",
+     "start": 9.052,
+     "end": 9.261
+    },
+    {
+     "word": "No",
+     "start": 9.381,
+     "end": 9.471
+    },
+    {
+     "word": "hugs",
+     "start": 9.51,
+     "end": 9.65
+    },
+    {
+     "word": "in",
+     "start": 9.669,
+     "end": 9.709
+    },
+    {
+     "word": "4",
+     "start": 9.759,
+     "end": 9.879
+    },
+    {
+     "word": "years.",
+     "start": 9.928,
+     "end": 10.356
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "My little brother Mo hugs everything. Pillows. The fridge.",
+   "start": 10.425,
+   "end": 12.892,
+   "words": [
+    {
+     "word": "My",
+     "start": 10.425,
+     "end": 10.524
+    },
+    {
+     "word": "little",
+     "start": 10.554,
+     "end": 10.673
+    },
+    {
+     "word": "brother",
+     "start": 10.693,
+     "end": 10.863
+    },
+    {
+     "word": "Mo",
+     "start": 10.902,
+     "end": 11.051
+    },
+    {
+     "word": "hugs",
+     "start": 11.111,
+     "end": 11.331
+    },
+    {
+     "word": "everything.",
+     "start": 11.37,
+     "end": 11.728
+    },
+    {
+     "word": "Pillows.",
+     "start": 11.838,
+     "end": 12.246
+    },
+    {
+     "word": "The",
+     "start": 12.296,
+     "end": 12.375
+    },
+    {
+     "word": "fridge.",
+     "start": 12.405,
+     "end": 12.892
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "On Sunday, a meteor the size of a bus headed for the bakery.",
+   "start": 12.961,
+   "end": 15.27,
+   "words": [
+    {
+     "word": "On",
+     "start": 12.961,
+     "end": 13.06
+    },
+    {
+     "word": "Sunday,",
+     "start": 13.101,
+     "end": 13.379
+    },
+    {
+     "word": "a",
+     "start": 13.399,
+     "end": 13.419
+    },
+    {
+     "word": "meteor",
+     "start": 13.468,
+     "end": 13.747
+    },
+    {
+     "word": "the",
+     "start": 13.787,
+     "end": 13.846
+    },
+    {
+     "word": "size",
+     "start": 13.876,
+     "end": 14.055
+    },
+    {
+     "word": "of",
+     "start": 14.075,
+     "end": 14.115
+    },
+    {
+     "word": "a",
+     "start": 14.145,
+     "end": 14.165
+    },
+    {
+     "word": "bus",
+     "start": 14.215,
+     "end": 14.403
+    },
+    {
+     "word": "headed",
+     "start": 14.453,
+     "end": 14.603
+    },
+    {
+     "word": "for",
+     "start": 14.623,
+     "end": 14.683
+    },
+    {
+     "word": "the",
+     "start": 14.703,
+     "end": 14.762
+    },
+    {
+     "word": "bakery.",
+     "start": 14.782,
+     "end": 15.27
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Everyone ran. Mo stood still, hugging his ice cream.",
+   "start": 15.339,
+   "end": 17.767,
+   "words": [
+    {
+     "word": "Everyone",
+     "start": 15.339,
+     "end": 15.657
+    },
+    {
+     "word": "ran.",
+     "start": 15.697,
+     "end": 16.055
+    },
+    {
+     "word": "Mo",
+     "start": 16.284,
+     "end": 16.423
+    },
+    {
+     "word": "stood",
+     "start": 16.463,
+     "end": 16.623
+    },
+    {
+     "word": "still,",
+     "start": 16.653,
+     "end": 16.871
+    },
+    {
+     "word": "hugging",
+     "start": 16.891,
+     "end": 17.08
+    },
+    {
+     "word": "his",
+     "start": 17.11,
+     "end": 17.169
+    },
+    {
+     "word": "ice",
+     "start": 17.219,
+     "end": 17.339
+    },
+    {
+     "word": "cream.",
+     "start": 17.359,
+     "end": 17.767
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "I had one idea. The thing I never do.",
+   "start": 17.835,
+   "end": 19.666,
+   "words": [
+    {
+     "word": "I",
+     "start": 17.835,
+     "end": 17.875
+    },
+    {
+     "word": "had",
+     "start": 17.935,
+     "end": 18.004
+    },
+    {
+     "word": "one",
+     "start": 18.045,
+     "end": 18.124
+    },
+    {
+     "word": "idea.",
+     "start": 18.154,
+     "end": 18.492
+    },
+    {
+     "word": "The",
+     "start": 18.811,
+     "end": 18.9
+    },
+    {
+     "word": "thing",
+     "start": 18.94,
+     "end": 19.04
+    },
+    {
+     "word": "I",
+     "start": 19.079,
+     "end": 19.099
+    },
+    {
+     "word": "never",
+     "start": 19.169,
+     "end": 19.278
+    },
+    {
+     "word": "do.",
+     "start": 19.318,
+     "end": 19.666
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "\"Mo, I stopped hugging you when Dad left. I thought it made me soft.\"",
+   "start": 19.735,
+   "end": 23.118,
+   "words": [
+    {
+     "word": "\"Mo,",
+     "start": 19.735,
+     "end": 20.123
+    },
+    {
+     "word": "I",
+     "start": 20.352,
+     "end": 20.382
+    },
+    {
+     "word": "stopped",
+     "start": 20.451,
+     "end": 20.65
+    },
+    {
+     "word": "hugging",
+     "start": 20.67,
+     "end": 20.859
+    },
+    {
+     "word": "you",
+     "start": 20.889,
+     "end": 20.949
+    },
+    {
+     "word": "when",
+     "start": 20.969,
+     "end": 21.049
+    },
+    {
+     "word": "Dad",
+     "start": 21.078,
+     "end": 21.218
+    },
+    {
+     "word": "left.",
+     "start": 21.267,
+     "end": 21.546
+    },
+    {
+     "word": "I",
+     "start": 21.725,
+     "end": 21.755
+    },
+    {
+     "word": "thought",
+     "start": 21.825,
+     "end": 21.964
+    },
+    {
+     "word": "it",
+     "start": 21.984,
+     "end": 22.023
+    },
+    {
+     "word": "made",
+     "start": 22.064,
+     "end": 22.183
+    },
+    {
+     "word": "me",
+     "start": 22.203,
+     "end": 22.263
+    },
+    {
+     "word": "soft.\"",
+     "start": 22.312,
+     "end": 23.118
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "I hugged him. Poof. A trampoline the size of a pool.",
+   "start": 23.187,
+   "end": 25.814,
+   "words": [
+    {
+     "word": "I",
+     "start": 23.187,
+     "end": 23.236
+    },
+    {
+     "word": "hugged",
+     "start": 23.296,
+     "end": 23.475
+    },
+    {
+     "word": "him.",
+     "start": 23.495,
+     "end": 23.634
+    },
+    {
+     "word": "Poof.",
+     "start": 23.784,
+     "end": 24.171
+    },
+    {
+     "word": "A",
+     "start": 24.4,
+     "end": 24.46
+    },
+    {
+     "word": "trampoline",
+     "start": 24.51,
+     "end": 24.909
+    },
+    {
+     "word": "the",
+     "start": 24.928,
+     "end": 24.987
+    },
+    {
+     "word": "size",
+     "start": 25.017,
+     "end": 25.187
+    },
+    {
+     "word": "of",
+     "start": 25.207,
+     "end": 25.246
+    },
+    {
+     "word": "a",
+     "start": 25.276,
+     "end": 25.296
+    },
+    {
+     "word": "pool.",
+     "start": 25.336,
+     "end": 25.814
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "The meteor hit it and bounced back into space.",
+   "start": 25.882,
+   "end": 27.514,
+   "words": [
+    {
+     "word": "The",
+     "start": 25.882,
+     "end": 25.971
+    },
+    {
+     "word": "meteor",
+     "start": 26.001,
+     "end": 26.211
+    },
+    {
+     "word": "hit",
+     "start": 26.251,
+     "end": 26.34
+    },
+    {
+     "word": "it",
+     "start": 26.37,
+     "end": 26.409
+    },
+    {
+     "word": "and",
+     "start": 26.439,
+     "end": 26.499
+    },
+    {
+     "word": "bounced",
+     "start": 26.539,
+     "end": 26.738
+    },
+    {
+     "word": "back",
+     "start": 26.768,
+     "end": 26.888
+    },
+    {
+     "word": "into",
+     "start": 26.927,
+     "end": 27.037
+    },
+    {
+     "word": "space.",
+     "start": 27.067,
+     "end": 27.514
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Mo hugged me back. The second one took out the library.",
+   "start": 27.583,
+   "end": 29.812,
+   "words": [
+    {
+     "word": "Mo",
+     "start": 27.583,
+     "end": 27.742
+    },
+    {
+     "word": "hugged",
+     "start": 27.782,
+     "end": 27.921
+    },
+    {
+     "word": "me",
+     "start": 27.941,
+     "end": 27.991
+    },
+    {
+     "word": "back.",
+     "start": 28.03,
+     "end": 28.329
+    },
+    {
+     "word": "The",
+     "start": 28.479,
+     "end": 28.558
+    },
+    {
+     "word": "second",
+     "start": 28.588,
+     "end": 28.747
+    },
+    {
+     "word": "one",
+     "start": 28.787,
+     "end": 28.867
+    },
+    {
+     "word": "took",
+     "start": 28.887,
+     "end": 28.976
+    },
+    {
+     "word": "out",
+     "start": 29.006,
+     "end": 29.066
+    },
+    {
+     "word": "the",
+     "start": 29.085,
+     "end": 29.145
+    },
+    {
+     "word": "library.",
+     "start": 29.175,
+     "end": 29.812
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Now the mayor high-fives with oven mitts. From a trampoline.",
+   "start": 29.881,
+   "end": 32.389,
+   "words": [
+    {
+     "word": "Now",
+     "start": 29.881,
+     "end": 30.0
+    },
+    {
+     "word": "the",
+     "start": 30.03,
+     "end": 30.09
+    },
+    {
+     "word": "mayor",
+     "start": 30.12,
+     "end": 30.309
+    },
+    {
+     "word": "high-fives",
+     "start": 30.349,
+     "end": 30.766
+    },
+    {
+     "word": "with",
+     "start": 30.787,
+     "end": 30.866
+    },
+    {
+     "word": "oven",
+     "start": 30.896,
+     "end": 31.075
+    },
+    {
+     "word": "mitts.",
+     "start": 31.115,
+     "end": 31.433
+    },
+    {
+     "word": "From",
+     "start": 31.582,
+     "end": 31.682
+    },
+    {
+     "word": "a",
+     "start": 31.712,
+     "end": 31.731
+    },
+    {
+     "word": "trampoline.",
+     "start": 31.761,
+     "end": 32.389
+    }
+   ]
+  }
+ ]
+}

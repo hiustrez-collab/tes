@@ -1,0 +1,39 @@
+line 1 at the shop street: "In this town, every hug makes a trampoline pop out of the gr"
+  people: (no blocking)
+  things: trampoline on the front (me)
+line 2 at the shop street: "A quick hug makes a plate-sized one. A real hug bounces a bu"
+  people: (no blocking)
+  things: trampoline on the front (me)
+line 3 at the shop street: "So nobody hugs. People high-five with oven mitts."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor
+line 4 at the shop street: "And me? The toughest kid here. No hugs in 4 years."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor
+line 5 at our kitchen: "My little brother Mo hugs everything. Pillows. The fridge."
+  people: (no blocking)
+  things: (none)
+line 6 at the shop street: "On Sunday, a meteor the size of a bus headed for the bakery."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor
+line 7 at the shop street: "Everyone ran. Mo stood still, hugging his ice cream."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor; ice cream HELD by mo
+line 8 at the shop street: "I had one idea. The thing I never do."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor; ice cream HELD by mo
+line 9 at the shop street: ""Mo, I stopped hugging you when Dad left. I thought it made "
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor; ice cream HELD by mo
+line 10 at the shop street: "I hugged him. Poof. A trampoline the size of a pool."
+  people: (no blocking)
+  things: trampoline on the -7,7 (me); oven mitt HELD by mayor; ice cream on the side (mo)
+line 11 at the shop street: "The meteor hit it and bounced back into space."
+  people: (no blocking)
+  things: trampoline on the -7,7 (me); oven mitt HELD by mayor; ice cream on the side (mo)
+line 12 at the shop street: "Mo hugged me back. The second one took out the library."
+  people: (no blocking)
+  things: trampoline on the -11,11 (me); oven mitt HELD by mayor; ice cream on the side (mo)
+line 13 at the shop street: "Now the mayor high-fives with oven mitts. From a trampoline."
+  people: (no blocking)
+  things: trampoline on the front (me); oven mitt HELD by mayor; ice cream on the side (mo)

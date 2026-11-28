@@ -1,0 +1,662 @@
+{
+  "title": "In This Town, Every Hug Makes a TRAMPOLINE",
+  "kind": "town",
+  "look": "natural",
+  "format": "vertical",
+  "fps": 30,
+  "seed": 8128,
+  "captions": false,
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "elevenlabs",
+    "id": "pNInz6obpgDQGcFmaJgB"
+  },
+  "keys": [
+    "hug",
+    "trampoline",
+    "meteor",
+    "Mo",
+    "4",
+    "oven mitts",
+    "library"
+  ],
+  "cast": [
+    {
+      "name": "me",
+      "preset": "kid",
+      "why": "the toughest kid in town, who has not hugged anyone since Dad left"
+    },
+    {
+      "name": "mo",
+      "preset": "brother",
+      "why": "his little brother, who hugs everything he sees"
+    },
+    {
+      "name": "mayor",
+      "preset": "rich guy",
+      "why": "the mayor, who has never hugged anyone in his life"
+    }
+  ],
+  "make": {
+    "trampoline": [
+      {
+        "shape": "egg",
+        "size": 7,
+        "w": 1,
+        "h": 0.075,
+        "d": 1,
+        "color": "#c9ced6",
+        "at": [
+          4,
+          0.72,
+          4
+        ]
+      },
+      {
+        "shape": "egg",
+        "size": 6.3,
+        "w": 1,
+        "h": 0.09,
+        "d": 1,
+        "color": "#2f6fd0",
+        "at": [
+          4,
+          0.74,
+          4
+        ]
+      },
+      {
+        "shape": "egg",
+        "size": 5.1,
+        "w": 1,
+        "h": 0.1,
+        "d": 1,
+        "color": "#8fb6ea",
+        "at": [
+          4,
+          0.75,
+          4
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#2b2f38",
+        "w": 0.3,
+        "h": 0.62,
+        "d": 0.3,
+        "at": [
+          6.4,
+          0.31,
+          6.4
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#2b2f38",
+        "w": 0.3,
+        "h": 0.62,
+        "d": 0.3,
+        "at": [
+          1.6,
+          0.31,
+          6.4
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#2b2f38",
+        "w": 0.3,
+        "h": 0.62,
+        "d": 0.3,
+        "at": [
+          6.4,
+          0.31,
+          1.6
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#2b2f38",
+        "w": 0.3,
+        "h": 0.62,
+        "d": 0.3,
+        "at": [
+          1.6,
+          0.31,
+          1.6
+        ]
+      }
+    ],
+    "oven mitt": [
+      {
+        "shape": "box",
+        "color": "#d8392f",
+        "w": 0.6,
+        "h": 0.9,
+        "d": 0.5,
+        "at": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#d8392f",
+        "size": 0.42,
+        "at": [
+          0.33,
+          0.6,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "color": "#f4f1e8",
+        "w": 0.64,
+        "h": 0.26,
+        "d": 0.54,
+        "at": [
+          0,
+          0.12,
+          0
+        ]
+      }
+    ],
+    "ice cream": [
+      {
+        "shape": "cone",
+        "color": "#d8a25a",
+        "size": 0.9,
+        "turn": [
+          180,
+          0,
+          0
+        ],
+        "at": [
+          0,
+          0.45,
+          0
+        ]
+      },
+      {
+        "shape": "ball",
+        "color": "#ff8fb8",
+        "size": 0.82,
+        "at": [
+          0,
+          1.08,
+          0
+        ]
+      }
+    ]
+  },
+  "places": [
+    {
+      "name": "the shop street",
+      "lines": [
+        "1-4",
+        "6-13"
+      ],
+      "build": "world:city",
+      "theme": "sunny"
+    },
+    {
+      "name": "our kitchen",
+      "lines": [
+        5
+      ],
+      "build": "building:house:kitchen"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this town, every hug makes a trampoline pop out of the ground.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "has": [
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": "front"
+            }
+          ],
+          "does": "the kid walks down the street and a small trampoline pops up in front of him"
+        },
+        {
+          "on": "trampoline",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "smirk",
+          "does": "the kid points at the trampoline and smirks"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "A quick hug makes a plate-sized one. A real hug bounces a bus.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "has": [
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": "front"
+            }
+          ],
+          "does": "the kid stands over a small trampoline and holds up one finger"
+        },
+        {
+          "on": "one",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "does": "Me laughs"
+        },
+        {
+          "on": "bus",
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "face": "grin",
+          "has": [
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": "front",
+              "size": 1.5
+            }
+          ],
+          "does": "the kid steps back from a trampoline as big as a pool and grins"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "So nobody hugs. People high-five with oven mitts.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mayor"
+          ],
+          "has": [
+            {
+              "thing": "oven mitt",
+              "hold": true,
+              "owner": "mayor"
+            }
+          ],
+          "does": "the kid and the mayor step apart and high-five, the mayor wearing a red oven mitt"
+        },
+        {
+          "on": "mitts",
+          "frame": "medium",
+          "who": [
+            "mayor"
+          ],
+          "face": "grin",
+          "does": "the mayor holds up his oven mitt and grins"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "And me? The toughest kid here. No hugs in 4 years.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "smirk",
+          "does": "the kid crosses his arms and smirks at the camera"
+        },
+        {
+          "on": "4",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": "cool",
+          "does": "the kid holds up 4 fingers"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "My little brother Mo hugs everything. Pillows. The fridge.",
+      "style": "town",
+      "place": "our kitchen",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mo"
+          ],
+          "does": "Mo runs in and hugs a pillow tight"
+        },
+        {
+          "on": "fridge",
+          "frame": "medium",
+          "who": [
+            "mo"
+          ],
+          "face": "happy",
+          "does": "Mo hugs the fridge with both arms"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "On Sunday, a meteor the size of a bus headed for the bakery.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me"
+          ],
+          "has": [
+            {
+              "thing": "meteor",
+              "mode": "fall"
+            }
+          ],
+          "does": "the kid looks up at the sky and points, shocked"
+        },
+        {
+          "on": "bakery",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "scared",
+          "does": "the kid runs toward the bakery, waving"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "Everyone ran. Mo stood still, hugging his ice cream.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "has": [
+            {
+              "thing": "ice cream",
+              "hold": true,
+              "owner": "mo"
+            }
+          ],
+          "does": "the crowd runs past while Mo stands still, hugging his ice cream"
+        },
+        {
+          "on": "stood",
+          "frame": "two",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "does": "Mo recoils, shocked"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "I had one idea. The thing I never do.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": "determined",
+          "does": "the kid's eyes go wide and he gasps"
+        },
+        {
+          "on": "never",
+          "frame": "medium",
+          "who": [
+            "me"
+          ],
+          "face": "nervous",
+          "does": "the kid looks at his own arms and gulps"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "\"Mo, I stopped hugging you when Dad left. I thought it made me soft.\"",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "two",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "face": {
+            "me": "sad",
+            "mo": "oh"
+          },
+          "does": "the kid steps up to Mo and holds out his arms"
+        },
+        {
+          "on": "when",
+          "frame": "two",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "does": "Mo recoils, shocked"
+        },
+        {
+          "on": "soft",
+          "frame": "face",
+          "who": [
+            "me"
+          ],
+          "face": "cry",
+          "does": "the kid wipes his eyes and talks"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "I hugged him. Poof. A trampoline the size of a pool.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "two",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "does": "the kid hugs Mo tight"
+        },
+        {
+          "on": "trampoline",
+          "frame": "wide",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "sfx": "pop",
+          "has": [
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": [
+                -7,
+                7
+              ],
+              "size": 1.5
+            }
+          ],
+          "does": "a giant trampoline bursts out of the road under them"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "The meteor hit it and bounced back into space.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "sfx": "hit",
+          "has": [
+            {
+              "thing": "meteor",
+              "mode": "launch"
+            }
+          ],
+          "does": "the meteor slams into the trampoline and shoots back into the sky"
+        },
+        {
+          "on": "space",
+          "frame": "top",
+          "who": [
+            "me"
+          ],
+          "face": "epic",
+          "does": "the kid cheers at the sky"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "Mo hugged me back. The second one took out the library.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "two",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "does": "Mo hugs the kid tight, laughing"
+        },
+        {
+          "on": "library",
+          "frame": "wide",
+          "who": [
+            "me",
+            "mo"
+          ],
+          "sfx": "break",
+          "has": [
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": [
+                -11,
+                11
+              ],
+              "size": 1.8
+            }
+          ],
+          "does": "a second giant trampoline bursts up behind them"
+        }
+      ],
+      "scene": "trampoline"
+    },
+    {
+      "line": "Now the mayor high-fives with oven mitts. From a trampoline.",
+      "style": "town",
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "mayor"
+          ],
+          "has": [
+            {
+              "thing": "oven mitt",
+              "hold": true
+            },
+            {
+              "thing": "trampoline",
+              "hold": false,
+              "at": "front",
+              "size": 1.5
+            }
+          ],
+          "does": "the mayor stands beside a giant trampoline and raises his oven mitt"
+        },
+        {
+          "on": "with",
+          "frame": "low",
+          "who": [
+            "mayor"
+          ],
+          "does": "Mayor cheers, jumping"
+        },
+        {
+          "on": "trampoline",
+          "frame": "medium",
+          "who": [
+            "mayor"
+          ],
+          "face": "laugh",
+          "does": "the mayor bounces and laughs at the camera"
+        }
+      ],
+      "scene": "trampoline"
+    }
+  ]
+}
